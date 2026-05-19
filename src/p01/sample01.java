@@ -5,7 +5,6 @@ public class sample01 {
 		System.out.println("山田");
 		System.out.println(23);
 		System.out.println("ソルクシーズ");
-		System.out.println("ソル");
 		System.out.println("アスウェア");
 	}
 
